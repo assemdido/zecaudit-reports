@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "tool_name": "zecaudit",
+    "tool_version": "0.2.2",
+    "report_schema_version": "1.0.0",
+    "report_id": "zecaudit-fc6761a4-4912-4f8b-823a-376fb37db2c3",
+    "signing_key_fingerprint": "52401faca5c51341",
+    "issuer": "zecfund.me Live Audit",
+    "network": "mainnet",
+    "start_height": 3475130,
+    "end_height": 3685123,
+    "scanned_height_range": "3475130..=3685123",
+    "scanned_ranges": [
+      "3475130..=3685123"
+    ],
+    "unscanned_gaps": [],
+    "coverage_complete": true,
+    "min_confirmations_applied": 1,
+    "excluded_unconfirmed_count": 0,
+    "end_block_hash": "000000000070fb2a35a2e60adcf89c965c4540379d7ce3bfc2132bf82b8f0eb7",
+    "transparent_gap_limit": 20,
+    "latest_scan_run_id": 210,
+    "latest_scan_at_utc": "2026-12-17T04:26:18Z",
+    "total_scan_runs": 210,
+    "memos_included": false,
+    "generated_at_utc": "2026-12-18T00:05:41Z"
+  },
+  "methodology_and_limitations": {
+    "verification_scope": "All shielded notes across Sapling, Orchard, and Ironwood (NU6.3) were detected locally via trial decryption using a read-only Unified Incoming Viewing Key (UIVK). Transparent external p2pkh receiving addresses (m/44'/133'/account'/0/i) were derived locally in consecutive dynamic gap-limit batches and queried against the local Zaino gRPC indexer until a full empty batch was observed. No seed phrase or spending key was ever requested, and no viewing key material was logged, persisted in SQLite, or transmitted over any network.",
+    "cryptographic_integrity": "Cryptographic Integrity: The Ed25519 signature and SHA-256 digests (payload_sha256 and csv_sha256) prove only that audit_report.json and audit_report.csv have not been altered since they were signed by the holder of the Ed25519 signing key. A VALID verification result confirms tamper-evidence of the exported artifacts, not independent blockchain attestation.",
+    "data_completeness": "Data Completeness: The signature does not by itself prove that all historical donations to the wallet are included. Completeness depends on scanning from the true wallet creation (birthday) height through the target end height (see metadata.scanned_height_range) using a trustworthy, fully synced Zaino indexer, and on all transparent receipts occurring within consecutive dynamic gap-limit batches.",
+    "shielded_pool_limitations": "Zcash shielded pools (Sapling, Orchard, and Ironwood) cryptographically conceal sender addresses and funding provenance on-chain. An Incoming Viewing Key proves receipt of confirmed funds and exact amounts, but cannot cryptographically identify the sender or source pool for shielded transactions or shielded-to-transparent deshielding outputs. Such transactions are explicitly labeled as 'Insufficient information / Unverifiable' with sender_identified set to false. Any decrypted memo text is self-declared free text from the sender (not cryptographic proof of identity) and is redacted by default unless --include-memos is explicitly enabled.",
+    "classification_definitions": [
+      {
+        "label": "No automated risk flags triggered (not an AML/compliance clearance)",
+        "meaning": "Observable transparent inputs or coinbase origins were inspected with no automated risk flags triggered in local verification scope. This is NOT an AML, KYC, or legal compliance clearance, and real-world identity cannot be established from chain data alone."
+      },
+      {
+        "label": "Potential risk indicators detected",
+        "meaning": "Observable on-chain data triggered a locally configured review indicator requiring manual compliance follow-up."
+      },
+      {
+        "label": "High-risk association detected",
+        "meaning": "Observable transparent input data matched a verified high-risk indicator under local screening rules."
+      },
+      {
+        "label": "Insufficient information / Unverifiable",
+        "meaning": "Sender address or funding provenance is cryptographically hidden (e.g., Sapling, Orchard, Ironwood, or shielded-funded transparent output) and cannot be verified from viewing keys alone."
+      }
+    ]
+  },
+  "summary": {
+    "transparent": {
+      "count": 0,
+      "total_zat": 0,
+      "total_zec": "0.00000000"
+    },
+    "sapling": {
+      "count": 0,
+      "total_zat": 0,
+      "total_zec": "0.00000000"
+    },
+    "orchard": {
+      "count": 0,
+      "total_zat": 0,
+      "total_zec": "0.00000000"
+    },
+    "ironwood": {
+      "count": 1,
+      "total_zat": 100000,
+      "total_zec": "0.00100000"
+    },
+    "total": {
+      "count": 1,
+      "total_zat": 100000,
+      "total_zec": "0.00100000"
+    }
+  },
+  "payments": [
+    {
+      "network": "mainnet",
+      "txid": "bb80b4b1194dff45c175da756fe20a74596040e788dafad1ac729e5a4f3b76c5",
+      "pool": "ironwood",
+      "output_index": 0,
+      "amount_zat": 100000,
+      "amount_zec": "0.00100000",
+      "block_height": 3646622,
+      "confirmations": 38502,
+      "detected": true,
+      "sender_identified": false,
+      "verification_status": "Cryptographically Verified Receipt (Shielded Unverifiable Origin)",
+      "risk_assessment": "No automated risk indicators triggered",
+      "classification": "Insufficient information / Unverifiable",
+      "limitations": "Ironwood (NU6.3) shielded transaction: sender address and funding origin are cryptographically hidden on-chain and cannot be verified from a viewing key. Decrypted memo is self-declared free text from the sender and is not cryptographic proof of sender identity.",
+      "memo_status": "text",
+      "memo": null
+    }
+  ],
+  "csv_sha256": "dc75d733bdf2b6039d010c0c2eb5f116171044e32847887cb0082f5e1409a668",
+  "signature": {
+    "algorithm": "Ed25519",
+    "public_key_hex": "bc7452302d6bd0701fc9cdabb7b019a0ad4b0b7e2087b2ed60ac90e2edcc9ac2",
+    "payload_sha256": "f2348b4d07bd9ac30a261f2f17a907760def54653636fd6b9a3f55e1d5346063",
+    "signature_hex": "52251d1d1a09a059a40ae925e7592704691512450d1d2f1ec7de3609e46a77ec8cd85da2c632ab122d1aa07721f9d7bd14c3ad13c2b385a81c5866ce2c81fd05"
+  }
+}

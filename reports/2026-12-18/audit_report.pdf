@@ -1,0 +1,1150 @@
+%PDF-1.7
+%€€€€
+
+1 0 obj
+<<
+  /Type /Catalog
+  /Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+  /Type /Pages
+  /Kids [6 0 R 8 0 R]
+  /Count 2
+>>
+endobj
+
+3 0 obj
+<<
+  /Type /Font
+  /Subtype /Type1
+  /BaseFont /Helvetica
+>>
+endobj
+
+4 0 obj
+<<
+  /Type /Font
+  /Subtype /Type1
+  /BaseFont /Helvetica-Bold
+>>
+endobj
+
+5 0 obj
+<<
+  /Type /Font
+  /Subtype /Type1
+  /BaseFont /Courier
+>>
+endobj
+
+6 0 obj
+<<
+  /Type /Page
+  /MediaBox [0 0 595 842]
+  /Parent 2 0 R
+  /Contents 7 0 R
+  /Resources <<
+    /Font <<
+      /F1 3 0 R
+      /F2 4 0 R
+      /F3 5 0 R
+    >>
+  >>
+>>
+endobj
+
+7 0 obj
+<<
+  /Length 7305
+>>
+stream
+q
+0.1 0.22 0.38 rg
+46 756 503 52 re
+f
+Q
+q
+1 1 1 rg
+BT
+/F2 16 Tf
+60 786 Td
+(ZecAudit - Verifiable Zcash Donation Audit Report) Tj
+ET
+Q
+q
+0.84 0.9 0.96 rg
+BT
+/F1 9.5 Tf
+60 768 Td
+(Local-First Selective Disclosure Report  |  Network: MAINNET  |  Tool v0.2.2) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 12 Tf
+46 730 Td
+(1. Audit Metadata) Tj
+ET
+Q
+q
+0.75 0.8 0.88 RG
+0.8 w
+46 725 m
+549 725 l
+S
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 711 Td
+(Report ID:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+191 711 Td
+(zecaudit-fc6761a4-4912-4f8b-823a-376fb37db2c3) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 697 Td
+(Signing Key Fingerprint:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+191 697 Td
+(52401faca5c51341) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 683 Td
+(Issuer:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 683 Td
+(zecfund.me Live Audit) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 669 Td
+(Tool & Schema:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 669 Td
+(zecaudit v0.2.2 (schema 1.0.0)) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 655 Td
+(Network:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 655 Td
+(mainnet) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 641 Td
+(Scanned Height Range:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 641 Td
+(3475130..=3685123 (inclusive)) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 627 Td
+(Coverage Status:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 627 Td
+(Complete (contiguous scanned range)) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 613 Td
+(End Block Hash:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+191 613 Td
+(000000000070fb2a35a2e60adcf89c965c4540379d7ce3bfc2132bf82b8f0eb7) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 599 Td
+(Transparent Gap Limit:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 599 Td
+(20 p2pkh indices per dynamic batch) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 585 Td
+(Latest Scan Run:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 585 Td
+(Run #210 at 2026-12-17T04:26:18Z (210 total runs)) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 571 Td
+(Min Confirmations:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 571 Td
+(1 block(s) (0 excluded)) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 557 Td
+(Memo Disclosure:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 557 Td
+(Redacted by default (pass --include-memos to disclose)) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 543 Td
+(Report Generated (UTC):) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 543 Td
+(2026-12-18T00:05:41Z) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 12 Tf
+46 521 Td
+(2. Donation Summary by Pool) Tj
+ET
+Q
+q
+0.75 0.8 0.88 RG
+0.8 w
+46 516 m
+549 516 l
+S
+Q
+q
+0.92 0.94 0.97 rg
+46 498 503 18 re
+f
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 9.5 Tf
+54 503 Td
+(Value Pool) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 9.5 Tf
+221 503 Td
+(Payments) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 9.5 Tf
+301 503 Td
+(Total (ZEC)) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 9.5 Tf
+421 503 Td
+(Total (zatoshi)) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9.5 Tf
+54 485 Td
+(Transparent (p2pkh)) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+221 485 Td
+(0) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+301 485 Td
+(0.00000000) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+421 485 Td
+(0) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9.5 Tf
+54 467 Td
+(Sapling) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+221 467 Td
+(0) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+301 467 Td
+(0.00000000) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+421 467 Td
+(0) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9.5 Tf
+54 449 Td
+(Orchard) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+221 449 Td
+(0) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+301 449 Td
+(0.00000000) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+421 449 Td
+(0) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9.5 Tf
+54 431 Td
+(Ironwood (NU6.3)) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+221 431 Td
+(1) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+301 431 Td
+(0.00100000) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+421 431 Td
+(100000) Tj
+ET
+Q
+q
+0.45 0.5 0.58 RG
+0.8 w
+46 424 m
+549 424 l
+S
+Q
+q
+0.95 0.96 0.98 rg
+46 408 503 18 re
+f
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F2 9.5 Tf
+54 413 Td
+(TOTAL) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+221 413 Td
+(1) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+301 413 Td
+(0.00100000) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+421 413 Td
+(100000) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 12 Tf
+46 380 Td
+(3. Confirmed Donations) Tj
+ET
+Q
+q
+0.75 0.8 0.88 RG
+0.8 w
+46 375 m
+549 375 l
+S
+Q
+q
+0.95 0.96 0.98 rg
+46 346 503 28 re
+f
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 8.5 Tf
+52 362 Td
+(#1 | Height 3646622 | Conf: 38502 | Pool: Ironwood (NU6.3) | Out #0) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 8.5 Tf
+52 350 Td
+(0.00100000 ZEC (100000 zat)) Tj
+ET
+Q
+q
+0.25 0.25 0.25 rg
+BT
+/F2 8.5 Tf
+52 332 Td
+(TXID:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 8.2 Tf
+88 332 Td
+(bb80b4b1194dff45c175da756fe20a74596040e788dafad1ac729e5a4f3b76c5) Tj
+ET
+Q
+q
+0.15 0.15 0.15 rg
+BT
+/F1 8.4 Tf
+52 319.5 Td
+(Detected: true | Sender Identified: false | Classification: Insufficient information /) Tj
+ET
+Q
+q
+0.15 0.15 0.15 rg
+BT
+/F1 8.4 Tf
+52 308 Td
+(Unverifiable) Tj
+ET
+Q
+q
+0.18 0.24 0.32 rg
+BT
+/F1 8.2 Tf
+52 296.5 Td
+(Verification: Cryptographically Verified Receipt (Shielded Unverifiable Origin) | Risk: No) Tj
+ET
+Q
+q
+0.18 0.24 0.32 rg
+BT
+/F1 8.2 Tf
+52 285 Td
+(automated risk indicators triggered) Tj
+ET
+Q
+q
+0.32 0.34 0.38 rg
+BT
+/F1 8.2 Tf
+52 273.5 Td
+(Limitations: Ironwood (NU6.3) shielded transaction: sender address and funding origin are) Tj
+ET
+Q
+q
+0.32 0.34 0.38 rg
+BT
+/F1 8.2 Tf
+52 262 Td
+(cryptographically hidden on-chain and cannot be verified from a viewing key. Decrypted memo is) Tj
+ET
+Q
+q
+0.32 0.34 0.38 rg
+BT
+/F1 8.2 Tf
+52 250.5 Td
+(self-declared free text from the sender and is not cryptographic proof of sender identity.) Tj
+ET
+Q
+q
+0.22 0.25 0.3 rg
+BT
+/F1 8.2 Tf
+52 239 Td
+(Memo Status: text ([REDACTED - pass --include-memos to disclose])) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 12 Tf
+46 213.5 Td
+(4. Methodology & Cryptographic Limitations) Tj
+ET
+Q
+q
+0.75 0.8 0.88 RG
+0.8 w
+46 208.5 m
+549 208.5 l
+S
+Q
+q
+0.15 0.15 0.15 rg
+BT
+/F2 9.5 Tf
+46 194.5 Td
+(Verification Scope) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 181.5 Td
+(All shielded notes across Sapling, Orchard, and Ironwood (NU6.3) were detected locally via) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 169 Td
+(trial decryption using a read-only Unified Incoming Viewing Key (UIVK). Transparent external) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 156.5 Td
+(p2pkh receiving addresses (m/44'/133'/account'/0/i) were derived locally in consecutive) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 144 Td
+(dynamic gap-limit batches and queried against the local Zaino gRPC indexer until a full empty) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 131.5 Td
+(batch was observed. No seed phrase or spending key was ever requested, and no viewing key) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 119 Td
+(material was logged, persisted in SQLite, or transmitted over any network.) Tj
+ET
+Q
+q
+0.15 0.15 0.15 rg
+BT
+/F2 9.5 Tf
+46 102.5 Td
+(Cryptographic Integrity vs. Data Completeness) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 89.5 Td
+(Cryptographic Integrity: The Ed25519 signature and SHA-256 digests \(payload_sha256 and) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 77 Td
+(csv_sha256\) prove only that audit_report.json and audit_report.csv have not been altered since) Tj
+ET
+Q
+q
+0.82 0.84 0.88 RG
+0.5 w
+46 40 m
+549 40 l
+S
+0.42 0.45 0.5 rg
+BT
+/F1 8 Tf
+46 28 Td
+(ZecAudit Local-First Verifiable Donation Audit Report  |  Page 1 of 2) Tj
+ET
+Q
+endstream
+endobj
+
+8 0 obj
+<<
+  /Type /Page
+  /MediaBox [0 0 595 842]
+  /Parent 2 0 R
+  /Contents 9 0 R
+  /Resources <<
+    /Font <<
+      /F1 3 0 R
+      /F2 4 0 R
+      /F3 5 0 R
+    >>
+  >>
+>>
+endobj
+
+9 0 obj
+<<
+  /Length 5138
+>>
+stream
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 794 Td
+(they were signed by the holder of the Ed25519 signing key. A VALID verification result) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 781.5 Td
+(confirms tamper-evidence of the exported artifacts, not independent blockchain attestation.) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 765 Td
+(Data Completeness: The signature does not by itself prove that all historical donations to the) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 752.5 Td
+(wallet are included. Completeness depends on scanning from the true wallet creation (birthday)) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 740 Td
+(height through the target end height (see metadata.scanned_height_range) using a trustworthy,) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 727.5 Td
+(fully synced Zaino indexer, and on all transparent receipts occurring within consecutive) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 715 Td
+(dynamic gap-limit batches.) Tj
+ET
+Q
+q
+0.15 0.15 0.15 rg
+BT
+/F2 9.5 Tf
+46 698.5 Td
+(Shielded Pool Privacy Limitations) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 685.5 Td
+(Zcash shielded pools (Sapling, Orchard, and Ironwood) cryptographically conceal sender) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 673 Td
+(addresses and funding provenance on-chain. An Incoming Viewing Key proves receipt of confirmed) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 660.5 Td
+(funds and exact amounts, but cannot cryptographically identify the sender or source pool for) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 648 Td
+(shielded transactions or shielded-to-transparent deshielding outputs. Such transactions are) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 635.5 Td
+(explicitly labeled as 'Insufficient information / Unverifiable' with sender_identified set to) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 623 Td
+(false. Any decrypted memo text is self-declared free text from the sender \(not cryptographic) Tj
+ET
+Q
+q
+0.18 0.18 0.18 rg
+BT
+/F1 9 Tf
+46 610.5 Td
+(proof of identity\) and is redacted by default unless --include-memos is explicitly enabled.) Tj
+ET
+Q
+q
+0.15 0.15 0.15 rg
+BT
+/F2 9.5 Tf
+46 594 Td
+(Classification Definitions) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 581 Td
+(- No automated risk flags triggered (not an AML/compliance clearance): Observable transparent) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 569.5 Td
+(inputs or coinbase origins were inspected with no automated risk flags triggered in local) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 558 Td
+(verification scope. This is NOT an AML, KYC, or legal compliance clearance, and real-world) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 546.5 Td
+(identity cannot be established from chain data alone.) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 531 Td
+(- Potential risk indicators detected: Observable on-chain data triggered a locally configured) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 519.5 Td
+(review indicator requiring manual compliance follow-up.) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 504 Td
+(- High-risk association detected: Observable transparent input data matched a verified high-risk) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 492.5 Td
+(indicator under local screening rules.) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 477 Td
+(- Insufficient information / Unverifiable: Sender address or funding provenance is) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 465.5 Td
+(cryptographically hidden \(e.g., Sapling, Orchard, Ironwood, or shielded-funded transparent) Tj
+ET
+Q
+q
+0.22 0.22 0.22 rg
+BT
+/F1 8.5 Tf
+46 454 Td
+(output\) and cannot be verified from viewing keys alone.) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F2 12 Tf
+46 430.5 Td
+(5. Cryptographic Integrity & Ed25519 Signature) Tj
+ET
+Q
+q
+0.75 0.8 0.88 RG
+0.8 w
+46 425.5 m
+549 425.5 l
+S
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 411.5 Td
+(Signature Algorithm:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F1 9 Tf
+191 411.5 Td
+(Ed25519) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 397.5 Td
+(Public Key (Ed25519):) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+191 397.5 Td
+(bc7452302d6bd0701fc9cdabb7b019a0ad4b0b7e2087b2ed60ac90e2edcc9ac2) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 383.5 Td
+(Payload SHA-256:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+191 383.5 Td
+(f2348b4d07bd9ac30a261f2f17a907760def54653636fd6b9a3f55e1d5346063) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 369.5 Td
+(CSV SHA-256:) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 9 Tf
+191 369.5 Td
+(dc75d733bdf2b6039d010c0c2eb5f116171044e32847887cb0082f5e1409a668) Tj
+ET
+Q
+q
+0.2 0.2 0.2 rg
+BT
+/F2 9.5 Tf
+46 355.5 Td
+(Signature (hex):) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 8.5 Tf
+191 355.5 Td
+(52251d1d1a09a059a40ae925e7592704691512450d1d2f1ec7de3609e46a77ec) Tj
+ET
+Q
+q
+0.12 0.12 0.12 rg
+BT
+/F3 8.5 Tf
+191 343.5 Td
+(8cd85da2c632ab122d1aa07721f9d7bd14c3ad13c2b385a81c5866ce2c81fd05) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F3 8.5 Tf
+46 325.5 Td
+(To verify this report offline, run: zecaudit verify-report --report) Tj
+ET
+Q
+q
+0.1 0.22 0.38 rg
+BT
+/F3 8.5 Tf
+46 313.5 Td
+(./reports_out/audit_report.json) Tj
+ET
+Q
+q
+0.82 0.84 0.88 RG
+0.5 w
+46 40 m
+549 40 l
+S
+0.42 0.45 0.5 rg
+BT
+/F1 8 Tf
+46 28 Td
+(ZecAudit Local-First Verifiable Donation Audit Report  |  Page 2 of 2) Tj
+ET
+Q
+endstream
+endobj
+
+xref
+0 10
+0000000000 65535 f
+0000000016 00000 n
+0000000070 00000 n
+0000000140 00000 n
+0000000217 00000 n
+0000000299 00000 n
+0000000374 00000 n
+0000000559 00000 n
+0000007919 00000 n
+0000008104 00000 n
+trailer
+<<
+  /Size 10
+  /Root 1 0 R
+>>
+startxref
+13297
+%%EOF
